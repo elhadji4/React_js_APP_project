@@ -1,0 +1,21 @@
+# Dépendances
+node_modules/
+
+# Build
+build/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environnement
+.env
+.env.*
+
+# Système / éditeurs
+.DS_Store
+.vscode/
+.idea/
